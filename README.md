@@ -1,5 +1,5 @@
 # ai-meeting-api-query
-Python3 app able to utilize AI for Generrative 12 Step Conversational Summaries, and API queries to produce json output & meeting query results to get query requests of keyword and conversational meeting queries.  
+Python3 app able to utilize AI for Generrative 12 Step Conversational Summaries, and API queries to produce json output & meeting query results to get query requests of keyword and conversational meeting queries.  *Google updated API calls, correct calls in src-postgresql/ directory.
 
 ## Requires
 * Linux webserver, Widows Server, also tested on Windows Desktop
