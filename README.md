@@ -7,11 +7,12 @@ Python3 app able to utilize AI for Generrative 12 Step Conversational Summaries,
 * Gemini API Key
 
 ## QuickStart
-1. place in .env file your Gemini API Key
-2. pip install -r requirements.txt
-3. python service.py install #Installs as Windows Service for JSON responses from https://ragpg.matthews.help/
-4. python service.py start #Verify with curl -UseBasicParsing "https://ragpg.matthews.help/health"
-5. query with $request = Invoke-RestMethod -Method Post -Uri "https://ragpg.matthews.help/query" ` -ContentType "application/json" ` -Body '{"question": "What meetings are available in Seal Beach?"}'; $request.answer;
+1. curl -UseBasicParsing "https://ragpg.matthews.help/health"
+2. query with $request = Invoke-RestMethod -Method Post -Uri "https://ragpg.matthews.help/query" ` -ContentType "application/json" ` -Body '{"question": "What meetings are available in Seal Beach?"}'; $request.answer;
+3. place in .env file your Gemini API Key
+4. pip install -r requirements.txt
+5. python service.py install #Installs as Windows Service for JSON responses from https://ragpg.matthews.help/
+6. python service.py start #Verify with command python cli.py7. 
 
 ![Meeting Query AI Chat Summarizes](successful-service.png)
 * Successful Install as Service
