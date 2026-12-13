@@ -29,8 +29,10 @@ Python3 app able to utilize AI for Generrative 12 Step Conversational Summaries,
 * https://www.longbeachaa.org/matthew-l-naatw-ai-in-aa-new-depth-to-meeting-list-a/
 
 ## Examples:
-* https://ragpg.matthews.help/ui
-* https://ragpg.matthews.help/docs
-* https://ragpg.matthews.help/health
-
+* https://ragpg.matthews.help/ui  AlmaLinux
+* https://ragpg.matthews.help/docs  AlmaLinux
+* https://ragpg.matthews.help/health  AlmaLinux
+* https://win.lovethecode.cloud/finder.html  Windows Server
+* https://win.lovethecode.cloud:8004/docs  Windows Server
+  
 ![Meeting Query AI Chat Summarizes](aameetingschat.png)
