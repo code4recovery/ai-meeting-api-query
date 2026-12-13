@@ -12,7 +12,7 @@ Python3 app able to utilize AI for Generrative 12 Step Conversational Summaries,
 3. place in .env file your Gemini API Key
 4. pip install -r requirements.txt
 5. python service.py install #Installs as Windows Service for JSON responses from python
-6. python service.py start #Verify with command python cli.py7. 
+6. python service.py start #Verify with command python cli.py. 
 
 ![Meeting Query AI Chat Summarizes](successful-service.png)
 * Successful Install as Service
