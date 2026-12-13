@@ -15,6 +15,7 @@ Python3 app able to utilize AI for Generrative 12 Step Conversational Summaries,
 6. python service.py start #Verify with command python cli.py.
 7. python -m uvicorn api:app --host <public IP> --port 8004
 8. curl.exe 'http://<public IP/domain>:8004/health' shows json output of server app
+9. visiting http://<public IP/domain>:8004/docs shows API Endpoints available
 
 ![Meeting Query AI Chat Summarizes](successful-service.png)
 * Successful Install as Service
