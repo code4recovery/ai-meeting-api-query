@@ -19,6 +19,9 @@ Python3 app able to utilize AI for Generrative 12 Step Conversational Summaries,
 ![Windows Services on Command Line](api-cmd.png)
 * Managing Service through command line
 
+## ToDo:
+* Install steps for Postgresql 17 installation on windows, windows firewall concerns, and activating a vector table between database & python3
+
 ## Background:
 * https://www.longbeachaa.org/matthew-l-naatw-ai-in-aa-new-depth-to-meeting-list-a/
 
