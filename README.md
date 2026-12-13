@@ -13,7 +13,7 @@ Python3 app able to utilize AI for Generrative 12 Step Conversational Summaries,
 4. pip install -r requirements.txt
 5. python service.py install #Installs as Windows Service for JSON responses from python
 6. python service.py start #Verify with command python cli.py.
-7. python -m uvicorn api:app --host <public IP> --port 8004
+7. python -m uvicorn api:app --host <public IP> --port 8004 // python -m uvicorn api:app --host 0.0.0.0 --port 8004 --ssl-keyfile C:\certs\<domain>-key.pem --ssl-certfile C:\certs\<domain>-chain.pem  *for optional Security https
 8. curl.exe 'http://<public IP/domain>:8004/health' shows json output of server app
 9. visiting http://<public IP/domain>:8004/docs shows API Endpoints available
 
