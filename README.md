@@ -24,6 +24,7 @@ Python3 app able to utilize AI for Generrative 12 Step Conversational Summaries,
 
 ## ToDo:
 * Install steps for Postgresql 17 installation on windows, windows firewall concerns, and activating a vector table between database & python3
+* Run with NSSM on port 443 without IIS
 
 ## Background:
 * https://www.longbeachaa.org/matthew-l-naatw-ai-in-aa-new-depth-to-meeting-list-a/
@@ -33,6 +34,6 @@ Python3 app able to utilize AI for Generrative 12 Step Conversational Summaries,
 * https://ragpg.matthews.help/docs  AlmaLinux
 * https://ragpg.matthews.help/health  AlmaLinux
 * https://win.lovethecode.cloud/finder.html  Windows Server
-* https://win.lovethecode.cloud:8004/docs  Windows Server
+* https://win.lovethecode.cloud/ui  Windows Server
   
 ![Meeting Query AI Chat Summarizes](aameetingschat.png)
