@@ -33,7 +33,7 @@ Python3 app able to utilize AI for Generrative 12 Step Conversational Summaries,
 * https://ragpg.matthews.help/ui  AlmaLinux
 * https://ragpg.matthews.help/docs  AlmaLinux
 * https://ragpg.matthews.help/health  AlmaLinux
-* https://win.lovethecode.cloud/finder.html  Windows Server
+* https://win.lovethecode.cloud/docs  Windows Server
 * https://win.lovethecode.cloud/ui  Windows Server
   
 ![Meeting Query AI Chat Summarizes](aameetingschat.png)
